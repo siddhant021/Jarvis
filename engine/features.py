@@ -170,7 +170,7 @@ def generateImage(prompt):
     import base64
     import os
 
-    genai.configure(api_key="AIzaSyAUlZzQPxGUFMUPlQPskKxHIWgAjJZED9w")
+    genai.configure(api_key="Your api key")
    
     try:
         model = genai.GenerativeModel(model_name="gemini-2.0-flash-preview-image-generation")
